@@ -1,0 +1,564 @@
+{
+  "results": [
+    {
+      "id": "demo-1-2",
+      "team": "云帆",
+      "version": "v1.1",
+      "model": "Agent 01",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-16T01:46:26.469649+00:00",
+      "total": 1279,
+      "score": 86.67099737244557,
+      "overall_accuracy": 0.9194683346364347,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 166,
+          "accuracy": 0.9273743016759777
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 48,
+          "accuracy": 0.7868852459016393
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 734,
+          "accuracy": 0.9696169088507266
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 228,
+          "accuracy": 0.8085106382978723
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-2-2",
+      "team": "北辰",
+      "version": "v1.1",
+      "model": "Agent 02",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-16T00:46:26.469649+00:00",
+      "total": 1279,
+      "score": 84.62803384686895,
+      "overall_accuracy": 0.8240813135261923,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 145,
+          "accuracy": 0.8100558659217877
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 56,
+          "accuracy": 0.9180327868852459
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 636,
+          "accuracy": 0.8401585204755614
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 217,
+          "accuracy": 0.7695035460992907
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-3-2",
+      "team": "星野",
+      "version": "v1.1",
+      "model": "Agent 03",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T23:46:26.469649+00:00",
+      "total": 1279,
+      "score": 81.596746374341,
+      "overall_accuracy": 0.8944487881157154,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 159,
+          "accuracy": 0.888268156424581
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 41,
+          "accuracy": 0.6721311475409836
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 696,
+          "accuracy": 0.9194187582562747
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 248,
+          "accuracy": 0.8794326241134752
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-4-2",
+      "team": "观澜",
+      "version": "v1.1",
+      "model": "Agent 04",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T22:46:26.469649+00:00",
+      "total": 1279,
+      "score": 79.55792212390598,
+      "overall_accuracy": 0.8100078186082877,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 129,
+          "accuracy": 0.7206703910614525
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 51,
+          "accuracy": 0.8360655737704918
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 613,
+          "accuracy": 0.809775429326288
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 243,
+          "accuracy": 0.8617021276595744
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-5-2",
+      "team": "远山",
+      "version": "v1.1",
+      "model": "Agent 05",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T21:46:26.469649+00:00",
+      "total": 1279,
+      "score": 75.51136788580271,
+      "overall_accuracy": 0.815480844409695,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 138,
+          "accuracy": 0.770949720670391
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 43,
+          "accuracy": 0.7049180327868853
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 659,
+          "accuracy": 0.8705416116248349
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 203,
+          "accuracy": 0.7198581560283688
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-6-2",
+      "team": "青岚",
+      "version": "v1.1",
+      "model": "Agent 06",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T20:46:26.469649+00:00",
+      "total": 1279,
+      "score": 71.89616670824805,
+      "overall_accuracy": 0.7505863956215794,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 122,
+          "accuracy": 0.6815642458100558
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 45,
+          "accuracy": 0.7377049180327869
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 598,
+          "accuracy": 0.7899603698811096
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 195,
+          "accuracy": 0.6914893617021277
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-7-2",
+      "team": "千帆",
+      "version": "v1.1",
+      "model": "Agent 07",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T19:46:26.469649+00:00",
+      "total": 1279,
+      "score": 66.20490014673614,
+      "overall_accuracy": 0.7959343236903831,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 113,
+          "accuracy": 0.6312849162011173
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 34,
+          "accuracy": 0.5573770491803278
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 651,
+          "accuracy": 0.8599735799207398
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 220,
+          "accuracy": 0.7801418439716312
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-8-2",
+      "team": "拾光",
+      "version": "v1.1",
+      "model": "Agent 08",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-15T18:46:26.469649+00:00",
+      "total": 1279,
+      "score": 61.6736332900793,
+      "overall_accuracy": 0.6770914777169664,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 102,
+          "accuracy": 0.5698324022346368
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 38,
+          "accuracy": 0.6229508196721312
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 560,
+          "accuracy": 0.7397622192866579
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 166,
+          "accuracy": 0.5886524822695035
+        }
+      },
+      "published_at": "2026-12-16T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-1-1",
+      "team": "云帆",
+      "version": "v1.0",
+      "model": "Agent 01",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-09T01:46:26.469649+00:00",
+      "total": 1279,
+      "score": 82.19907630858508,
+      "overall_accuracy": 0.8537920250195465,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 161,
+          "accuracy": 0.8994413407821229
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 45,
+          "accuracy": 0.7377049180327869
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 666,
+          "accuracy": 0.8797886393659181
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 220,
+          "accuracy": 0.7801418439716312
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-2-1",
+      "team": "北辰",
+      "version": "v1.0",
+      "model": "Agent 02",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-09T00:46:26.469649+00:00",
+      "total": 1279,
+      "score": 78.2994154032414,
+      "overall_accuracy": 0.746677091477717,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 138,
+          "accuracy": 0.770949720670391
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 51,
+          "accuracy": 0.8360655737704918
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 560,
+          "accuracy": 0.7397622192866579
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 206,
+          "accuracy": 0.7304964539007093
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-3-1",
+      "team": "星野",
+      "version": "v1.0",
+      "model": "Agent 03",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T23:46:26.469649+00:00",
+      "total": 1279,
+      "score": 75.1525570858014,
+      "overall_accuracy": 0.8084440969507428,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 150,
+          "accuracy": 0.8379888268156425
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 37,
+          "accuracy": 0.6065573770491803
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 613,
+          "accuracy": 0.809775429326288
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 234,
+          "accuracy": 0.8297872340425532
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-4-1",
+      "team": "观澜",
+      "version": "v1.0",
+      "model": "Agent 04",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T22:46:26.469649+00:00",
+      "total": 1279,
+      "score": 72.60445949787146,
+      "overall_accuracy": 0.7654417513682564,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 118,
+          "accuracy": 0.659217877094972
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 45,
+          "accuracy": 0.7377049180327869
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 590,
+          "accuracy": 0.7793923381770145
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 226,
+          "accuracy": 0.8014184397163121
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-5-1",
+      "team": "远山",
+      "version": "v1.0",
+      "model": "Agent 05",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T21:46:26.469649+00:00",
+      "total": 1279,
+      "score": 67.8487488636077,
+      "overall_accuracy": 0.7607505863956215,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 125,
+          "accuracy": 0.6983240223463687
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 37,
+          "accuracy": 0.6065573770491803
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 628,
+          "accuracy": 0.8295904887714664
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 183,
+          "accuracy": 0.648936170212766
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-6-1",
+      "team": "青岚",
+      "version": "v1.0",
+      "model": "Agent 06",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T20:46:26.469649+00:00",
+      "total": 1279,
+      "score": 62.970435857534426,
+      "overall_accuracy": 0.6856919468334637,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 107,
+          "accuracy": 0.5977653631284916
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 38,
+          "accuracy": 0.6229508196721312
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 560,
+          "accuracy": 0.7397622192866579
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 172,
+          "accuracy": 0.6099290780141844
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-7-1",
+      "team": "千帆",
+      "version": "v1.0",
+      "model": "Agent 07",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T19:46:26.469649+00:00",
+      "total": 1279,
+      "score": 59.70740263394227,
+      "overall_accuracy": 0.727130570758405,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 97,
+          "accuracy": 0.5418994413407822
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 32,
+          "accuracy": 0.5245901639344263
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 606,
+          "accuracy": 0.8005284015852048
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 195,
+          "accuracy": 0.6914893617021277
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    },
+    {
+      "id": "demo-8-1",
+      "team": "拾光",
+      "version": "v1.0",
+      "model": "Agent 08",
+      "group": "模拟演示",
+      "kind": "mock",
+      "completed_at": "2026-12-08T18:46:26.469649+00:00",
+      "total": 1279,
+      "score": 53.893208889321656,
+      "overall_accuracy": 0.5973416731821736,
+      "dimensions": {
+        "L2_main": {
+          "total": 179,
+          "correct": 84,
+          "accuracy": 0.4692737430167598
+        },
+        "L3_main": {
+          "total": 61,
+          "correct": 35,
+          "accuracy": 0.5737704918032787
+        },
+        "L1_sub": {
+          "total": 757,
+          "correct": 507,
+          "accuracy": 0.6697490092470277
+        },
+        "L2_sub": {
+          "total": 282,
+          "correct": 138,
+          "accuracy": 0.48936170212765956
+        }
+      },
+      "published_at": "2026-12-09T02:46:26.469649+00:00"
+    }
+  ]
+}
